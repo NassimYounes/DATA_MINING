@@ -1,0 +1,25 @@
+# Secrets & clés API
+.streamlit/secrets.toml
+.env
+
+# Cache Streamlit
+.streamlit/cache
+
+# Données sensibles ou très grosses
+data/*.csv
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
